@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inertia — Flashcards</title>
+  <meta name="description" content="Crie pastas, baralhos e flashcards, estude com repetição espaçada e veja sua coleção crescer como uma árvore.">
+  <meta name="theme-color" content="#f3eee2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121813" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Inertia">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Inertia — início">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-5 3-8 7-8 11 0 3 2 5 5 6v3c-2 1-4 3-6 5h2c1-1 3-2 5-3 0 1-1 2-2 3h8c-1-1-2-2-2-3 2 1 4 2 5 3h2c-2-2-4-4-6-5v-3c3-1 5-3 5-6 0-4-3-8-8-11z" fill="currentColor"/></svg>
+      <span>Inertia</span>
+    </a>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <nav class="tabbar" aria-label="Navegação principal">
+    <a href="#/" data-tab="lib"><svg viewBox="0 0 24 24"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H9l2 2h7.5A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/></svg><span>Coleção</span></a>
+    <a href="#/arvore" data-tab="tree"><svg viewBox="0 0 24 24"><path d="M12 3c-3 2-5 4.5-5 7 0 2 1.3 3.4 3.5 3.9V16l-3.5 4M12 3c3 2 5 4.5 5 7 0 2-1.3 3.4-3.5 3.9V16l3.5 4M10.5 16h3M12 16v4"/></svg><span>Árvore</span></a>
+    <a href="#/estudar" data-tab="study"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="13" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></svg><span>Estudar</span></a>
+    <a href="#/ajustes" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span>Ajustes</span></a>
+  </nav>
+
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status"></div>
+  <input type="file" id="filePick" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>
